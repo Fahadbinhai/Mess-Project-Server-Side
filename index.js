@@ -4,6 +4,10 @@ const dotenv = require('dotenv');
 const mongoose = require('mongoose');
 
 
+app.use(cors());
+app.use(express.json());
+
+
 dotenv.config();
 const app = express();
 const port = process.env.PORT || 3000;
